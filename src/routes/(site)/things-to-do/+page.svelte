@@ -76,6 +76,7 @@
 	}
 
 	.card {
+		position: relative;
 		text-align: center;
 		transition: transform 0.15s;
 		background: var(--color-yellow);
@@ -108,7 +109,19 @@
 		color: var(--color-bg);
 	}
 
-	.card a:hover {
+	/* Stretches the link's click area over the whole card. */
+	.card a::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+	}
+
+	.card:has(a):focus-within {
+		outline: 3px solid var(--color-pink);
+		outline-offset: 2px;
+	}
+
+	.card:hover a {
 		color: var(--color-pink);
 		background: var(--color-magenta);
 	}

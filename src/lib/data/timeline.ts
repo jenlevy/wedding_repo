@@ -52,7 +52,7 @@ export const timeline: TimelineItem[] = [
 	},
 	{
 		date: 'August 2022',
-		title: 'Jenna Graduates',
+		title: 'Jenna Moves to Durham',
 		description:
 			'Jenna moves to Durham and Adrian visits a whole lot!',
 		images: timelinePhotos('visiting_1.jpeg', 'visiting_2.jpeg')

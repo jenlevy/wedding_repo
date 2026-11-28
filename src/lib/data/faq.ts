@@ -11,12 +11,7 @@ export const faqs: FaqItem[] = [
 	},
   {
 		question: 'Where should I stay',
-		answer: 'We recommend staying anywhere in the Chapel Hill/Durham area. The Hampton Inn of of Chapel Hill/Carborro - Downtown is a great option. There are also many lovely airbnb options in the area.'
-	},
-	{
-		question: 'Are kids allowed?',
-		answer:
-			'Yes! We\'ve listed you and your kids on the guest list, but feel free to reach out if there are any questions.'
+		answer: 'We recommend staying anywhere in the Chapel Hill/Durham area. The Hampton Inn of of Chapel Hill/Carborro - Downtown is a great option. In the near future we will post info about hotel blocks! There are also many lovely airbnb options in the area.'
 	},
 	{
 		question: 'Will there be parking?',

@@ -45,7 +45,7 @@ export const thingsToDo: ThingToDo[] = [
 		category: 'eat',
 		description:
 			'North Carolina\'s oldest continually running original restaurant located on Franklin Street in Chapel Hill. Perfect location to take a stroll around campus after your meal.',
-		link: '#'
+		link: 'https://www.carolinacoffeeshop.com/'
 	},
 	{
 		name: 'Open Eye Cafe',
@@ -65,20 +65,20 @@ export const thingsToDo: ThingToDo[] = [
 		name: 'Caffe Driade',
 		category: 'drink',
 		description: 'Tucked away off of E. Franklin Street, this little coffee shop offers so much calm and beauty. Grab a coffee and stroll on the trail located right next to the shop.',
-		link: 'https://thepitnc.com/'
+		link: 'https://caffedriade.com/'
 	},
 	{
 		name: 'Ponysaurus',
 		category: 'drink',
 		description:
 			'Great brewery in Durham with a great outdoor patio. Also has some delicious pizza.',
-		link: 'https://https://www.ponysaurusbrewing.com/'
+		link: 'https://www.ponysaurusbrewing.com/'
 	},
 	{
 		name: 'The Daily Beer Bar',
 		category: 'drink',
 		description: 'Located in the heart of downtown Durham, the Daily Beer bar serves both great coffee and great beer.',
-		link: 'https://thepitnc.com/'
+		link: 'https://www.thedailybeerbar.com/'
 	},
 	{
 		name: 'Joe Van Gogh',
