@@ -12,7 +12,7 @@
 	</h1>
 	<div class="divider"></div>
 	<p class="page-subtitle">
-		The milestones that brought us here!
+		The lore that brought us here!
 	</p>
 
 	<div class="timeline">
